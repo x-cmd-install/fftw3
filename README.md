@@ -31,8 +31,8 @@ Overall score: **4.3 / 10**
 Lowest-scoring checks:
 
 - **Code-Review** (4/10) — Found 10/24 approved changesets -- score normalized to 4
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Maintained** (4/10) — 4 commit(s) and 1 issue activity found in the last 90 days -- score normalized to 4
+- **Packaging** (-1/10) — packaging workflow not detected
 
 ## Source
 
@@ -46,22 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,122 · **Forks**: 730 · **Open issues**: 318 · **Contributors**: 44
+- **Stars**: 3,122 · **Forks**: 731 · **Open issues**: 318 · **Contributors**: 44
 
 ## Totals (cumulative)
 
-- **Releases**: 2 · **Merged PRs**: 53 · **Open PRs**: 35 · **Closed issues**: 159 · **Open issues**: 159 · **Commits**: 3199
+- **Releases**: 2 · **Merged PRs**: 53 · **Open PRs**: 36 · **Closed issues**: 159 · **Open issues**: 159 · **Commits**: 3199
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last60d | 2026-10-07 | 0 | 2 | 8 | 0 | 2 | 0 |
-| 90d | 2026-09-07 | 0 | 2 | 9 | 1 | 5 | 0 |
-| last180d | 2026-06-09 | 0 | 4 | 14 | 2 | 7 | 0 |
-| 360d | 2025-12-11 | 0 | 5 | 15 | 6 | 9 | 0 |
-| last720d | 2024-12-16 | 0 | 9 | 18 | 14 | 16 | 33 |
+| 30d | 2026-11-07 | 0 | 0 | 2 | 0 | 1 | 0 |
+| last60d | 2026-10-08 | 0 | 2 | 9 | 0 | 2 | 4 |
+| 90d | 2026-09-08 | 0 | 2 | 10 | 1 | 5 | 4 |
+| last180d | 2026-06-10 | 0 | 4 | 15 | 2 | 7 | 4 |
+| 360d | 2025-12-12 | 0 | 5 | 16 | 6 | 9 | 21 |
+| last720d | 2024-12-17 | 0 | 9 | 19 | 14 | 16 | 33 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for fftw3 lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T09:00:17Z._
+_Snapshot: `data/card/261207.yml` · 2026-12-07T09:18:50Z._
