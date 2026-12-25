@@ -46,7 +46,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,124 · **Forks**: 732 · **Open issues**: 318 · **Contributors**: 44
+- **Stars**: 3,125 · **Forks**: 733 · **Open issues**: 318 · **Contributors**: 44
 
 ## Totals (cumulative)
 
@@ -56,12 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last60d | 2026-10-25 | 0 | 0 | 4 | 0 | 1 | 0 |
-| 90d | 2026-09-25 | 0 | 2 | 11 | 0 | 2 | 4 |
-| last180d | 2026-06-27 | 0 | 4 | 14 | 2 | 7 | 4 |
-| 360d | 2025-12-29 | 0 | 5 | 17 | 6 | 9 | 21 |
-| last720d | 2025-01-03 | 0 | 9 | 20 | 14 | 16 | 33 |
+| 30d | 2026-11-25 | 0 | 0 | 2 | 0 | 0 | 0 |
+| last60d | 2026-10-26 | 0 | 0 | 4 | 0 | 1 | 0 |
+| 90d | 2026-09-26 | 0 | 2 | 10 | 0 | 2 | 4 |
+| last180d | 2026-06-28 | 0 | 4 | 14 | 2 | 7 | 4 |
+| 360d | 2025-12-30 | 0 | 5 | 17 | 6 | 9 | 21 |
+| last720d | 2025-01-04 | 0 | 9 | 20 | 14 | 16 | 33 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for fftw3 lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T07:19:56Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:16:23Z._
